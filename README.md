@@ -10,7 +10,7 @@
 - **Databases:** SQL, NoSQL & Vector DB. PostgreSQL and pgVector as my core.
 - **Programming:** Mainly Python. Familiar with OOP, functional, declarative and event-driven programming.
 - **Tools & Environment:** pgAdmin, Docker, CLI, Git/GitHub for tracking issues and PRs. Use VsCode as IDE.
-- **Additional proficiency in:** dbt, Snowflake, Apache Airflow, Hadoop, PySpark and Kafka.
+- **Also proficient in:** dbt, Snowflake, Apache Airflow, Hadoop, PySpark and Kafka.
 
 **Engineering Approach:** Technology-agnostic. Choosing techstack based on the problem & faced constraints and system requirements.
 
