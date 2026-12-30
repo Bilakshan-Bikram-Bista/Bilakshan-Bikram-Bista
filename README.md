@@ -1,7 +1,7 @@
 ## Hello, World! 👋
-<details><summary><strong>
+<details open><summary>
  
-### 6 things I do professionally (Click to expand):-</strong></summary>
+### 6 things I do professionally (Click to expand):-</summary>
 
 1. Database engineering: Schema design, data modelling, designing & maintaining transformation pipelines (cron-scheduled MVs)
 2. DBA: Cross-module data integration, Migrations, Load Testing & Seeding, Backup & Recovery, Incident Troubleshooting
