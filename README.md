@@ -5,7 +5,7 @@
 
 1. Database engineering: Schema design, data modelling, designing & maintaining transformation pipelines (cron-scheduled MVs)
 2. DBA: Cross-module data integration, Migrations, Load Testing & Seeding, Backup & Recovery, Incident Troubleshooting
-3. Performance optimization & security: query tuning, indexing, role-based access control
+3. Performance optimization & security: Query Tuning & Optimization, Indexing, Monitoring, Role-Based Access Control
 4. Analytics & backend development: data layers for dashboards and reports
 5. Systems architecture & modelling: architecture mapping, bottleneck analysis
 6. Capacity planning and cost estimation for db platforms on the cloud
