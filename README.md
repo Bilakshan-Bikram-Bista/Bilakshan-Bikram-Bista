@@ -20,6 +20,6 @@
 
 **Engineering Approach:** Technology-agnostic. Choosing techstack based on the problem & faced constraints and system requirements.
 
-**Current learning list:** Systems Programming(Rust), Time series DB, Graph DB, NewSQL/Distributed SQL DB, IaC, GraphQL & gRPC.
+**Current learning list:** Systems Programming(Rust), Time series DB, Graph DB, NewSQL/Distributed SQL, IaC, GraphQL & gRPC.
 
 **Personal Interests:** Making To-Do lists, Larping on Reddit, grinding efootball, Running, Learning to play the keyboard
