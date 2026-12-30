@@ -18,7 +18,7 @@
 - **Expanding Into:** dbt, Snowflake, Apache Airflow, Hadoop, PySpark and Kafka.
 </details>
 
-**Engineering Approach:** Technology-agnostic. Choosing techstack based on the problem & faced constraints and system requirements.
+**Engineering Approach:** Technology-agnostic. Choosing techstack based on the problem, faced constraints and system requirements.
 
 **Current learning list:** Systems Programming(Rust), Time series DB, Graph DB, NewSQL/Distributed SQL, IaC, GraphQL & gRPC.
 
