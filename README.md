@@ -1,13 +1,14 @@
 ## Hello, World! 👋
 <details><summary>
  
-### 5 things I do professionally (Click me):-</summary>
+### 6 things I do professionally (Click me):-</summary>
 
-1. Database engineering & administration: Schema design, data modelling, maintaining cron-scheduled materialized view pipelines, migrations and backups
-2. Performance optimization & security: query tuning, indexing, role-based access control
-3. Analytics & backend development: data layers for dashboards and reports
-4. Systems architecture & modelling: architecture mapping, bottleneck analysis
-5. Capacity Planning and Cost estimation for db platforms on the cloud
+1. Database engineering: Schema design, data modelling, designing & maintaining transformation pipelines (cron-scheduled MVs)
+2. DBA: Cross-module data integration, Migrations, Load Testing & Seeding, Backup & Recovery, Incident Troubleshooting
+3. Performance optimization & security: query tuning, indexing, role-based access control
+4. Analytics & backend development: data layers for dashboards and reports
+5. Systems architecture & modelling: architecture mapping, bottleneck analysis
+6. Capacity Planning and Cost estimation for db platforms on the cloud
 </details><details><summary>
 
 ### What I Work with (Click me):-</summary>
