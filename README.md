@@ -1,5 +1,5 @@
 ## Hello, World! 👋
-<details open><summary>
+<details><summary>
  
 ### 6 things I do professionally (Click to expand):-</summary>
 
