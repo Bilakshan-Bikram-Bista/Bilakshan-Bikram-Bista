@@ -1,10 +1,9 @@
 ## Hello, World! 👋
-
 <details><summary>
-  
+ 
 ### 5 things I do professionally (Click me):-</summary>
 
-1. Database engineering & administration: Schema design, data modelling, migrations and backups
+1. Database engineering & administration: Schema design, data modelling, maintaining cron-scheduled materialized view pipelines, migrations and backups
 2. Performance optimization & security: query tuning, indexing, role-based access control
 3. Analytics & backend development: data layers for dashboards and reports
 4. Systems architecture & modelling: architecture mapping, bottleneck analysis
