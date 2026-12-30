@@ -12,10 +12,10 @@
 </details><details><summary>
 
 ### What I Work with (Click to expand):-</summary>
-- **Databases:** SQL, NoSQL & Vector Databases. Primarily PostgreSQL and pgVector.
-- **Programming:** Mainly Python, Typescript. Familiar with OOP, functional, declarative and event-driven programming.
-- **Tools & Environment:** pgAdmin, TypeORM, pnpm, Docker, CLI, Git/GitHub for tracking issues and PRs. VsCode as my IDE.
-- **Expanding Into:** dbt, Snowflake, Apache Airflow, Hadoop, PySpark and Kafka.
+- **🛢️Databases:** SQL, NoSQL & Vector Databases. Primarily PostgreSQL and pgVector.
+- **💻Programming:** Mainly Python, Typescript. Familiar with OOP, functional, declarative and event-driven programming.
+- **🛠️Tools & Environment:** pgAdmin, TypeORM, pnpm, Docker, CLI, Git/GitHub for tracking issues and PRs. VsCode as my IDE.
+- **📈Expanding Into:** dbt, Snowflake, Apache Airflow, Hadoop, PySpark and Kafka.
 </details>
 
 **Engineering Approach:** Technology-agnostic. Choosing techstack based on the problem, faced constraints and system requirements.
