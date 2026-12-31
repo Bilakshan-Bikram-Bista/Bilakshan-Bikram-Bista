@@ -24,4 +24,4 @@
 
 **Contact Mail:** bilakshanbikram@gmail.com
 
-**Personal Interests:** Making To-Do Lists, Football(CB), Turning half-remembered songs into noise pollution, Reading(Instagram Comments)
+**Personal Interests:** Making To-Do Lists, Playing Football(CB), Turning half-remembered songs into noise pollution
