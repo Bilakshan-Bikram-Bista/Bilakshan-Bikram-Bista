@@ -22,4 +22,6 @@
 
 **Current learning list:** Systems Programming(Rust), Time series DB, Graph DB, NewSQL/Distributed SQL, IaC, GraphQL & gRPC.
 
-**Personal Interests:** Making To-Do Lists, Larping on Reddit, Grinding efootball, Running, Learning to play the keyboard
+**Contact Mail:** bilakshan101@gmail.com
+
+**Personal Interests:** Making To-Do Lists, Collecting unfinished books like Pokémon, Reading Terms of Service for fun, Grinding efootball, Running, Learning to play the keyboard. Favorite Color: Green.
