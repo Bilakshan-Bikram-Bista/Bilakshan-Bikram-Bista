@@ -24,4 +24,4 @@
 
 **Contact Mail:** bilakshanbikram@gmail.com
 
-**Personal Interests:** Making To-Do Lists, Collecting unfinished books like Pokémon, Reading Terms of Service for fun, Grinding efootball, Running, Learning to play the keyboard. Favorite Color: Green.
+**Personal Interests:** Making To-Do Lists, Football(CB), Turning half-remembered songs into noise pollution, Reading(Instagram Comments)
